@@ -461,6 +461,8 @@ with a small reproducer and the relevant output. Useful findings, false positive
 framework patterns all help guide the next improvements.
 
 Follow the project and my other developer tools [on Telegram](https://t.me/kisel_it).
+There is also a [step-by-step guide in Russian](https://kisel-it.ru/guides/find-dead-code) on
+[Кисель в Айти](https://kisel-it.ru), my site with guides and free practice on AI agents and code.
 
 ## More projects
 
